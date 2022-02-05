@@ -18,12 +18,6 @@ So Booking Time will seek to meet the above requirements. I am a bit of a purist
 
 For me this is both a hobby and a learning experience. I am fresh from an ICT degree from learning at home with the Open University but other than that I don't work in ICT and have no other experience than playing on my laptop for most of my life! I have a family, a full time job and several other hobbies so progress will be fairly slow, but I am motivated to work on this.
 
-### As of today, 18th April 2021
-I have the base of the system in place and have the ability to create/edit/delete a location and an asset, further more there is code ready for the next few stages. Assets can now have a selection of timeslots that can differ each day of the week, they can be in multiples of time at 1 minute intervals, for instance the timeslots can be 15 minutes long, 60 minutes long, 127 minutes long, whatever you feel! Or if you want to ditch times you can set them to be all day (a setup suited to a hotel for example). It is important to not that this hasn't yet been fully tested so it may still be possible to break the form here plus there are a few more usability tweaks to sort.
-
-Next steps:
-
-* Do some testing on the add/edit asset code, its a fairly complex setup so I may find a couple of errors.
-* Have a little look at the layout of the forms before progressing further.
-* After this I will likely start to focus on the client system and look at bringing in the JavaScript calendar that I have already written separately and implement making a simple booking.
+### As of today, 5th February 2021
+As it stands the the bulk of the core system is in place, however I have been working separately on a REST API that would suit BookingTime nicely. I intend to take a fresh look at BookingTime, I have learned a lot so far so I think I would like to take what I have learned and have a fresh look at implementing this code as a RESTful web application. I first need to complete my test case then I would like to further practice by transitioning my other main Github software called KeepingStock
 
