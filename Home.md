@@ -18,6 +18,6 @@ So Booking Time will seek to meet the above requirements. I am a bit of a purist
 
 For me this is both a hobby and a learning experience. I am fresh from an ICT degree from learning at home with the Open University but other than that I don't work in ICT and have no other experience than playing on my laptop for most of my life! I have a family, a full time job and several other hobbies so progress will be fairly slow, but I am motivated to work on this.
 
-### As of today, 5th February 2021
-As it stands the the bulk of the core system is in place, however I have been working separately on a REST API that would suit BookingTime nicely. I intend to take a fresh look at BookingTime, I have learned a lot so far so I think I would like to take what I have learned and have a fresh look at implementing this code as a RESTful web application. I first need to complete my test case then I would like to further practice by transitioning my other main Github software called KeepingStock
+### As of today, 23rd December 2022
+As it stands the the bulk of the core system is in place, its possible to create and manager a user, add/manage a location and asset and then create and view a booking. When creating an asset its possible to set the length of each timeslot and make available timeslots for differing times each day.
 
